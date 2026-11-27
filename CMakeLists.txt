@@ -41,7 +41,6 @@ juce_add_plugin(XoxicoaPrism
     IS_MIDI_EFFECT            FALSE
     EDITOR_WANTS_KEYBOARD_FOCUS FALSE
     COPY_PLUGIN_AFTER_BUILD   FALSE
-    VST3_AUTO_MANIFEST        FALSE
     VST3_CATEGORIES           Fx Delay
     AU_MAIN_TYPE              kAudioUnitType_Effect)
 
@@ -72,12 +71,6 @@ if(APPLE)
                 VERBATIM)
         endif()
     endforeach()
-endif()
-
-# moduleinfo.json is optional for VST3 hosts. The automatic step crashed the JUCE helper on the CI runner, so it is
-# off; the helper target is still defined so CI can run it as a separate, non-fatal diagnostic step.
-if(APPLE)
-    _juce_add_vst3_manifest_helper_target()
 endif()
 
 if(XP_BUILD_TESTS)

@@ -12,7 +12,7 @@ inline const std::vector<Preset>& factoryPresets()
     {
         // grid: 0 Free 1 1/4 2 1/8 3 1/8T 4 1/16 5 1/16T 6 1/32 | scale: 0 Free 1 Chrom 2 Oct 3 Fifths 4 mTri 5 MTri 6 mPent 7 Minor
         // route: 0 Parallel 1 Grain>Spec 2 Spec>Grain
-        using KV = std::initializer_list<std::pair<const char*, float>>;
+        using KV = std::vector<std::pair<const char*, float>>;   // owns its data (an initializer_list here would dangle)
         std::vector<std::pair<const char*, KV>> rows {
             { "Init", {} },
             { "Rage Stutter 1/16",    { { "g_grid", 4 }, { "g_density", 7 }, { "g_size", 70 }, { "g_spray", 0 }, { "g_shape", 0.15f }, { "g_width", 0.5f },
