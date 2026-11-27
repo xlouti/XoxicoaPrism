@@ -1,0 +1,18 @@
+Xoxicoa Prism GENERATE test: 7 styles x Wild 0.35 / 1.0 x 25 rolls on both melodies (2 bars)
+
+Rage       wild 0.35: loudness vs input   -4.59 ..   -1.28 dB, max peak   -1.75 dBFS, 25/25 ok
+Rage       wild 1.00: loudness vs input   -5.50 ..   -1.74 dB, max peak   -3.36 dBFS, 25/25 ok
+Pluggnb    wild 0.35: loudness vs input   -3.01 ..    0.28 dB, max peak   -4.94 dBFS, 25/25 ok
+Pluggnb    wild 1.00: loudness vs input   -2.91 ..   -0.98 dB, max peak   -4.86 dBFS, 25/25 ok
+Shimmer    wild 0.35: loudness vs input   -3.11 ..   -1.13 dB, max peak   -4.00 dBFS, 25/25 ok
+Shimmer    wild 1.00: loudness vs input   -3.24 ..   -0.98 dB, max peak   -2.87 dBFS, 25/25 ok
+Glitch     wild 0.35: loudness vs input   -6.49 ..   -2.36 dB, max peak   -3.71 dBFS, 25/25 ok
+Glitch     wild 1.00: loudness vs input   -6.94 ..   -1.68 dB, max peak   -1.98 dBFS, 25/25 ok
+Slow Pad   wild 0.35: loudness vs input   -5.04 ..   -1.47 dB, max peak   -5.64 dBFS, 25/25 ok
+Slow Pad   wild 1.00: loudness vs input   -5.55 ..   -1.85 dB, max peak   -5.31 dBFS, 25/25 ok
+Reverse    wild 0.35: loudness vs input   -3.31 ..   -0.59 dB, max peak   -2.67 dBFS, 25/25 ok
+Reverse    wild 1.00: loudness vs input   -4.61 ..   -1.60 dB, max peak   -5.13 dBFS, 25/25 ok
+Chaos      wild 0.35: loudness vs input   -7.08 ..   -0.34 dB, max peak   -2.35 dBFS, 25/25 ok
+Chaos      wild 1.00: loudness vs input   -7.61 ..   -1.40 dB, max peak   -5.60 dBFS, 25/25 ok
+
+350 rolls, 350 ok, 0 flagged.

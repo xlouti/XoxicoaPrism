@@ -1,0 +1,11 @@
+Xoxicoa Prism test summary (2026-11-26 19:45 EST)
+knob test:     ok  (24 controls tested, 24 passed, 0 flagged.)
+safety:        ok  (ALL PASSED)
+generate:      ok  (350 rolls, 350 ok, 0 flagged.)
+pitch check:   ok
+lag 2048 latency 2048 gain 1.0000
+shift +7 formant +0 -> loudest partial 659.2 Hz (expected 659.3)
+shift +12 formant +0 -> loudest partial 880.4 Hz (expected 880.0)
+shift -12 formant +0 -> loudest partial 219.7 Hz (expected 220.0)
+shift +0 formant +6 -> loudest partial 439.5 Hz (expected 440.0)
+shift +0 formant -6 -> loudest partial 439.5 Hz (expected 440.0)
