@@ -85,6 +85,14 @@ jobs:
           done
           cp README.md package/
           ditto -c -k --sequesterRsrc --keepParent package XoxicoaPrism_mac_universal.zip
+      - name: VST3 manifest helper diagnostic (informational)
+        continue-on-error: true
+        run: |
+          cmake --build build-mac --config Release --target juce_vst3_helper
+          H="$(find build-mac -name juce_vst3_helper -type f -perm -u+x | head -1)"
+          echo "helper: $H"
+          lldb --batch -o run -o bt -o quit -- "$H" -create -version 1.0.0 -path "package/Xoxicoa Prism.vst3" -output /tmp/moduleinfo.json || true
+          cat /tmp/moduleinfo.json 2>/dev/null | head -40 || true
       - name: Validate AU (informational)
         continue-on-error: true
         run: |
